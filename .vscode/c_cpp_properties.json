@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "name": "ESP-IDF",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Users/rdchi/esp/v5.5/esp-idf/components/**",
+                "C:/Users/rdchi/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20241119/xtensa-esp-elf/include",
+                "C:/Users/rdchi/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20241119/xtensa-esp-elf/lib/gcc/xtensa-esp-elf/14.2.0/include",
+                "C:/Users/rdchi/Documents/Mestrado/codigos/aquisicao_de_dados/sistema_de_aquisicao/build/config"
+            ],
+            "defines": [
+                "ESP_PLATFORM",
+                "IDF_VER=v5.5"
+            ],
+            "compilerPath": "C:/Users/rdchi/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20241119/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc.exe",
+            "cStandard": "gnu17",
+            "cppStandard": "gnu++17",
+            "intelliSenseMode": "gcc-x86"
+        }
+    ],
+    "version": 4
+}
